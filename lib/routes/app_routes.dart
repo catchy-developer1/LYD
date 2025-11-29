@@ -6,6 +6,8 @@ import 'package:locate_your_dentist/modules/dashboard/patient_dashboard.dart';
 import 'package:locate_your_dentist/modules/dashboard/superAdmin.dart';
 import 'package:locate_your_dentist/modules/dashboard/userType_list.dart';
 import 'package:locate_your_dentist/modules/job_pages/create_job_admin.dart';
+import 'package:locate_your_dentist/modules/job_pages/view_job_webinar_posts.dart';
+import 'package:locate_your_dentist/modules/job_pages/view_webinar_page.dart';
 import 'package:locate_your_dentist/modules/landing_page/onboard_page.dart';
 import 'package:locate_your_dentist/modules/notification_page/view_notifications.dart';
 import 'package:locate_your_dentist/modules/plans/view_plan.dart';
@@ -147,6 +149,14 @@ class AppPages {
     GetPage(
         name: AppRoutes.jobSeekerEditProfilePage,
         page: ()=> const EditProfilePage()
+    ),
+    GetPage(
+        name: AppRoutes.viewJobWebinarPage,
+        page: ()=> const ViewJobWebinar()
+    ),
+    GetPage(
+        name: AppRoutes.viewWebinarPage,
+        page: ()=>  WebinarViewPage()
     )
   ];
 }

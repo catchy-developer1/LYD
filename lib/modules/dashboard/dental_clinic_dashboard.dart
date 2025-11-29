@@ -152,7 +152,7 @@ class _DentalClinicDashboardState extends State<DentalClinicDashboard> {
                         onTap: (){
                           print(title);
                           if(title[index]=="Job Posts/Webinars") {
-                          Get.toNamed('/createJobAdminPage');
+                          Get.toNamed('/viewJobWebinarPage');
 
                           }
                           else {
@@ -301,7 +301,7 @@ class _DentalClinicDashboardState extends State<DentalClinicDashboard> {
                             child: Row(
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
-                                Text('Webinars',)
+                                Text('Webinars')
                               ],
                             ),
                           )

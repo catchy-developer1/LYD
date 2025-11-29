@@ -27,6 +27,9 @@ class AppRoutes {
   static const filterPageJobSeekersPage='/filterPageJobSeekersPage';
   static const aboutUsPage='/aboutUsPage';
   static const createJobAdminPage='/createJobAdminPage';
+  static const viewJobWebinarPage='/viewJobWebinarPage';
+  static const viewWebinarPage='/viewWebinarPage';
+
   //dashboard
   static const patientDashboard = '/patientDashboard';
   static const superAdminDashboard='/superAdminDashboard';

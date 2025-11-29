@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:locate_your_dentist/api/api.dart';
+import 'package:locate_your_dentist/common_widgets/common_bottom_navigation.dart';
 import 'package:locate_your_dentist/common_widgets/common_textfield.dart';
 import 'package:locate_your_dentist/common_widgets/common_textstyles.dart';
 import 'package:locate_your_dentist/common_widgets/custom_toast.dart';
@@ -228,7 +229,7 @@ String? endTime;
                                 backgroundColor: AppColors.primary,
                               ),
                               child: Text(
-                                "Create Account",
+                                "Create Job",
                                 style: AppTextStyles.body(context, color: AppColors.white,fontWeight: FontWeight.bold),
                               ),
                             ),
@@ -295,7 +296,7 @@ String? endTime;
                                 alignment: Alignment.topLeft,
                                 child: Text('Start Time',style: AppTextStyles.caption
                                   (context,color: AppColors.black,fontWeight: FontWeight.bold),)),
-                            SizedBox(height: size * 0.01),
+                            SizedBox(height: size * 0.02),
 
                             Row(
                                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -361,7 +362,7 @@ String? endTime;
                             Align(
                                 alignment: Alignment.topLeft,
                                 child: Text('End Time',style: AppTextStyles.caption(context,color: AppColors.black,fontWeight: FontWeight.bold),)),
-                            SizedBox(height: size * 0.01),
+                            SizedBox(height: size * 0.02),
 
                             Row(
                                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -478,7 +479,7 @@ String? endTime;
                                   backgroundColor: AppColors.primary,
                                 ),
                                 child: Text(
-                                  "Create Account",
+                                  "Create Webinar",
                                   style: AppTextStyles.body(context, color: AppColors.white,fontWeight: FontWeight.bold),
                                 ),
                               ),
@@ -494,6 +495,7 @@ String? endTime;
           );
         }
       ),
+      bottomNavigationBar: CommonBottomNavigation(currentIndex: 0),
     );
   }
 }

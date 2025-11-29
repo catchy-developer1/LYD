@@ -96,7 +96,7 @@ class _JobSeekerDashboardState extends State<JobSeekerDashboard> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text('Welcome Back',style: TextStyle(fontSize: size*0.04,fontWeight: FontWeight.bold,color: Colors.black,),),
-              Text('Saswanth',style: TextStyle(fontSize: size*0.03,fontWeight: FontWeight.normal,color: Colors.grey),),
+              Text('Saswanth',style: TextStyle(fontSize: size*0.03,fontWeight: FontWeight.bold,color: Colors.black),),
             ],
           ),
           leading: Padding(
